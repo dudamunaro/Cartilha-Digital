@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartilha - Academia Action</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1d3557, #457b9d);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    nav {
+      background: #ffffff;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1d3557;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #457b9d;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .titulo {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .titulo h2 {
+      font-size: 32px;
+      color: #1d3557;
+      margin-bottom: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #1d3557;
+      margin-bottom: 15px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .importante {
+      background: #1d3557;
+      color: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Academia Action</h1>
+    <p>
+      Cartilha Digital de Acessibilidade, Ergonomia e Segurança desenvolvida pela equipe do projeto de Informática, Sociedade e Ética.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#acessibilidade">Acessibilidade</a>
+    <a href="#seguranca">Segurança</a>
+    <a href="#ergonomia">Ergonomia</a>
+    <a href="#higiene">Higiene</a>
+  </nav>
+
+  <section id="acessibilidade">
+    <div class="titulo">
+      <h2>Acessibilidade</h2>
+      <p>Melhorias para promover inclusão e facilitar a circulação dos usuários.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Espaço entre aparelhos</h3>
+        <ul>
+          <li>Ampliar os corredores entre os equipamentos.</li>
+          <li>Facilitar a circulação de cadeirantes.</li>
+          <li>Melhorar a mobilidade dos alunos.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Banheiros acessíveis</h3>
+        <ul>
+          <li>Instalar barras de apoio.</li>
+          <li>Melhorar o espaço de circulação.</li>
+          <li>Garantir acessibilidade adequada.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Sinalização</h3>
+        <ul>
+          <li>Adicionar placas de emergência.</li>
+          <li>Melhorar sinalizações internas.</li>
+          <li>Facilitar a orientação dos usuários.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="seguranca">
+    <div class="titulo">
+      <h2>Segurança</h2>
+      <p>Orientações importantes para prevenção de acidentes.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Equipamentos</h3>
+        <ul>
+          <li>Realizar manutenção periódica.</li>
+          <li>Substituir aparelhos desgastados.</li>
+          <li>Utilizar presilhas de segurança.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Organização</h3>
+        <ul>
+          <li>Evitar fios espalhados no chão.</li>
+          <li>Organizar pesos e acessórios.</li>
+          <li>Garantir espaço seguro para circulação.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Emergência</h3>
+        <ul>
+          <li>Instalar mais placas de saída.</li>
+          <li>Verificar extintores regularmente.</li>
+          <li>Adicionar iluminação de emergência.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ergonomia">
+    <div class="titulo">
+      <h2>Ergonomia</h2>
+      <p>Melhorias para conforto e qualidade do ambiente.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Ambiente</h3>
+        <ul>
+          <li>Melhorar a disposição dos aparelhos.</li>
+          <li>Reduzir áreas apertadas.</li>
+          <li>Promover maior conforto.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Funcionários</h3>
+        <ul>
+          <li>Treinamentos sobre ergonomia.</li>
+          <li>Capacitação em primeiros socorros.</li>
+          <li>Atendimento mais humanizado.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Avaliação física</h3>
+        <ul>
+          <li>Retomar avaliações físicas.</li>
+          <li>Melhor acompanhamento dos alunos.</li>
+          <li>Treinos mais seguros e personalizados.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="higiene">
+    <div class="titulo">
+      <h2>Higiene e Organização</h2>
+      <p>Cuidados necessários para um ambiente mais saudável.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Limpeza</h3>
+        <ul>
+          <li>Higienização diária dos aparelhos.</li>
+          <li>Limpeza constante do ambiente.</li>
+          <li>Organização dos materiais.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Estrutura</h3>
+        <ul>
+          <li>Reparo em paredes descascadas.</li>
+          <li>Troca de pisos danificados.</li>
+          <li>Manutenção dos espelhos.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Saúde</h3>
+        <ul>
+          <li>Controle da presença de pombos.</li>
+          <li>Melhoria da ventilação.</li>
+          <li>Ambiente mais seguro e confortável.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="importante">
+      <h2>Objetivo do Projeto</h2>
+      <p>
+        Propor melhorias voltadas à acessibilidade, ergonomia, segurança e qualidade do ambiente da Academia Action, promovendo inclusão, conforto e bem-estar para alunos e colaboradores.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Projeto desenvolvido para a disciplina de Informática, Sociedade e Ética.</p>
+  </footer>
+
+</body>
+</html>
